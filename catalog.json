@@ -1,0 +1,7 @@
+{
+  "id": "sport-hub",
+  "name": "Спорт",
+  "packs": [
+    { "url": "packs/jump-rope/pack.json" }
+  ]
+}

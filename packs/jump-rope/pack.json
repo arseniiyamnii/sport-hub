@@ -1,0 +1,24 @@
+{
+  "id": "jump-rope",
+  "version": "1.0.0",
+  "name": "Скакалка",
+  "core": "^1.0.0",
+  "exercises": [
+    {
+      "id": "series",
+      "title": "Скакалка: цель подряд",
+      "icon": "🪢",
+      "module": "@core/modules/adaptive-goal/1/index.js",
+      "moduleVersion": "^1.0.0",
+      "params": {
+        "units": ["прыжок", "прыжка", "прыжков"],
+        "defaultGoal": 1000,
+        "impact": 1.0,
+        "cadence": { "low": 1.5, "mid": 1.8, "high": 2.1 },
+        "testAttempts": 3,
+        "testCapSeconds": 900,
+        "bodyAreas": ["calves", "shins", "achilles", "ankles", "feet", "knees", "thighs", "back", "shoulders"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101317">
+<title>Спорт</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<script type="importmap">
+{ "imports": { "@core/": "./core/" } }
+</script>
+<link rel="stylesheet" href="core/engine/1/style.css">
+</head>
+<body>
+<main id="app"></main>
+<script type="module">
+import { boot } from '@core/engine/1/boot.js';
+await boot('catalog.json');
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
